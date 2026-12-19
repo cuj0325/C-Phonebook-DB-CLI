@@ -31,8 +31,8 @@ Linux `termios` 제어로 구현한 터미널 기반 연락처 데이터베이�
 ## Demo
 
 <p align="center">
-  <img src="docs/intro.png" alt="Intro Banner" width="48%" />
-  <img src="docs/sort.png" alt="Sorted Table" width="48%" />
+  <img src="docs/검색.png" alt="Intro Banner" width="48%" />
+  <img src="docs/메뉴.png" alt="Sorted Table" width="48%" />
 </p>
 
 ## Project Structure
