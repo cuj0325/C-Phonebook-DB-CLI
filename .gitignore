@@ -1,0 +1,13 @@
+# 컴파일 결과물 (실행 파일, 오브젝트 파일)
+*.o 
+*.out
+phonebook
+db-cil
+build/
+
+#DB
+*.dat
+DATABASE.dat
+
+.vscode/*
+!.vscode/tasks.json
