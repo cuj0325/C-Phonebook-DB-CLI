@@ -14,7 +14,16 @@ Linux `termios` 제어로 구현한 터미널 기반 연락처 데이터베이�
 - **영속성 저장:** 프로그램 종료/실행 시 `DATABASE.dat` 바이너리 파일 자동 동기화
 - **터미널 UX:** `Enter` 없이 단일 키 입력 처리 및 종료 시 터미널 상태(`ECHO`, `ICANON`) 자동 복구
 
+## Project Structure
+.
+├── phonebook.c       # 프로그램 진입점 및 메인 이벤트 루프
+├── LinkedList.c/.h   # 더미 Head/Tail 기반 이중 연결 리스트 CRUD, 정렬, 메모리 해제
+├── File.c/.h         # DATABASE.dat 바이너리 직렬화/역직렬화
+├── UI.c/.h           # 인트로 배너, 메뉴 바, 레코드 테이블 출력
+├── TerminalGuard.h   # termios 설정 변경 및 종료 시 원상복구 가드
+└── Makefile
+
 ## Build & Run
 ```bash
-make
+make 
 ./phonebook
