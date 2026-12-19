@@ -47,6 +47,7 @@ Linux `termios` 제어로 구현한 터미널 기반 연락처 데이터베이�
 | 9 | <img src="docs/일반화면.png" width="380" /> | 10 | <img src="docs/종료.png" width="380" /> |
 
 </details>
+
 ## Project Structure
 ```text
 .
