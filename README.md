@@ -31,10 +31,22 @@ Linux `termios` 제어로 구현한 터미널 기반 연락처 데이터베이�
 ## Demo
 
 <p align="center">
-  <img src="docs/검색.png" alt="Intro Banner" width="48%" />
-  <img src="docs/메뉴.png" alt="Sorted Table" width="48%" />
+  <img src="docs/일반화면.png" alt="Intro Banner" width="48%" />
+  <img src="docs/정렬후화면.png" alt="SORT by Age" width="48%" />
 </p>
 
+<details>
+<summary>전체 시나리오 스크린샷 10장 보기</summary>
+
+| # | Screen | # | Screen |
+| :---: | :--- | :---: | :--- |
+| 1 | <img src="docs/초기화면.png" width="380" /> | 2 | <img src="docs/메뉴.png" width="380" /> |
+| 3 | <img src="docs/검색.png" width="380" /> | 4 | <img src="docs/편집.png" width="380" /> |
+| 5 | <img src="docs/소트.png" width="380" /> | 6 | <img src="docs/정렬후화면.png" width="380" /> |
+| 7 | <img src="docs/삭제.png" width="380" /> | 8 | <img src="docs/삭제후화면.png" width="380" /> |
+| 9 | <img src="docs/일반화면.png" width="380" /> | 10 | <img src="docs/종료.png" width="380" /> |
+
+</details>
 ## Project Structure
 ```text
 .
