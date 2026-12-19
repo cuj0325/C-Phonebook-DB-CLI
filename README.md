@@ -15,6 +15,7 @@ Linux `termios` 제어로 구현한 터미널 기반 연락처 데이터베이�
 - **터미널 UX:** `Enter` 없이 단일 키 입력 처리 및 종료 시 터미널 상태(`ECHO`, `ICANON`) 자동 복구
 
 ## Project Structure
+'''text
 .
 ├── phonebook.c       # 프로그램 진입점 및 메인 이벤트 루프
 ├── LinkedList.c/.h   # 더미 Head/Tail 기반 이중 연결 리스트 CRUD, 정렬, 메모리 해제
