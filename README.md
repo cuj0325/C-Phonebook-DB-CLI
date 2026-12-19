@@ -23,6 +23,7 @@ Linux `termios` 제어로 구현한 터미널 기반 연락처 데이터베이�
 ├── UI.c/.h           # 인트로 배너, 메뉴 바, 레코드 테이블 출력
 ├── TerminalGuard.h   # termios 설정 변경 및 종료 시 원상복구 가드
 └── Makefile
+'''
 
 ## Build & Run
 ```bash
