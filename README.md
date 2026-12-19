@@ -28,6 +28,13 @@ Linux `termios` 제어로 구현한 터미널 기반 연락처 데이터베이�
 - **원인:** 연결 리스트 전체 해제 시 `Head`부터 `Tail`까지 순회하면서 `free` 순서가 꼬이면 Dangling Pointer 접근 위험이 존재.
 - **해결:** 다음 노드 포인터를 먼저 백업한 뒤 현재 노드를 해제하고, 빈 리스트·단일 노드·중복 값 정렬 등 경계 케이스를 점검.
 
+## Demo
+
+<p align="center">
+  <img src="docs/intro.png" alt="Intro Banner" width="48%" />
+  <img src="docs/sort.png" alt="Sorted Table" width="48%" />
+</p>
+
 ## Project Structure
 ```text
 .
